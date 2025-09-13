@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Deploy - Landing Page com Quiz</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2563eb;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .step {
+            background: #f8fafc;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+        .step h3 {
+            color: #1f2937;
+            margin-top: 0;
+        }
+        .code {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+        .highlight {
+            background: #fef3c7;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .success {
+            background: #d1fae5;
+            border-left-color: #10b981;
+        }
+        .warning {
+            background: #fef3c7;
+            border-left-color: #f59e0b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Guia de Deploy - Landing Page com Quiz</h1>
+        
+        <div class="step">
+            <h3>1. Personalização Completa</h3>
+            <p>Antes de fazer o deploy, certifique-se de que personalizou todos os elementos no arquivo <span class="highlight">config.js</span>:</p>
+            <ul>
+                <li>✅ Informações da empresa</li>
+                <li>✅ Redes sociais</li>
+                <li>✅ Conteúdo da página</li>
+                <li>✅ Perguntas do quiz</li>
+                <li>✅ Resultados personalizados</li>
+                <li>✅ Depoimentos reais</li>
+                <li>✅ Cores da marca</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>2. Teste Local</h3>
+            <p>Abra o arquivo <span class="highlight">index.html</span> no navegador e teste:</p>
+            <ul>
+                <li>✅ Navegação da página</li>
+                <li>✅ Funcionamento do quiz</li>
+                <li>✅ Responsividade (mobile/tablet)</li>
+                <li>✅ Links e botões</li>
+                <li>✅ Formulários (se houver)</li>
+            </ul>
+        </div>
+
+        <div class="step success">
+            <h3>3. Opções de Deploy</h3>
+            <p><strong>Recomendado:</strong> Use uma das opções abaixo para hospedar sua landing page:</p>
+            
+            <h4>🌐 Netlify (Mais Fácil)</h4>
+            <ol>
+                <li>Acesse <a href="https://netlify.com" target="_blank">netlify.com</a></li>
+                <li>Faça login com GitHub</li>
+                <li>Clique em "New site from Git"</li>
+                <li>Selecione seu repositório</li>
+                <li>Clique em "Deploy site"</li>
+            </ol>
+
+            <h4>⚡ Vercel (Rápido)</h4>
+            <ol>
+                <li>Acesse <a href="https://vercel.com" target="_blank">vercel.com</a></li>
+                <li>Conecte com GitHub</li>
+                <li>Importe o projeto</li>
+                <li>Deploy automático</li>
+            </ol>
+
+            <h4>📁 GitHub Pages (Gratuito)</h4>
+            <ol>
+                <li>Faça upload dos arquivos para um repositório GitHub</li>
+                <li>Vá em Settings > Pages</li>
+                <li>Selecione "Deploy from a branch"</li>
+                <li>Escolha a branch main</li>
+            </ol>
+        </div>
+
+        <div class="step warning">
+            <h3>4. Configurações Pós-Deploy</h3>
+            <p>Após o deploy, configure:</p>
+            
+            <h4>🔗 Domínio Customizado</h4>
+            <div class="code">
+# Exemplo: seusite.com
+# Configure DNS para apontar para seu servidor
+# Adicione certificado SSL (HTTPS)
+            </div>
+
+            <h4>📊 Analytics</h4>
+            <div class="code">
+# No config.js, adicione seus IDs:
+analytics: {
+    googleAnalytics: "G-XXXXXXXXXX",
+    facebookPixel: "123456789012345"
+}
+            </div>
+
+            <h4>📧 Integração com CRM</h4>
+            <div class="code">
+# Configure webhook no config.js:
+integrations: {
+    webhookUrl: "https://hooks.zapier.com/hooks/catch/..."
+}
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>5. Checklist Final</h3>
+            <p>Antes de considerar o projeto finalizado:</p>
+            
+            <h4>✅ Funcionalidades</h4>
+            <ul>
+                <li>Quiz funcionando corretamente</li>
+                <li>Resultados personalizados aparecendo</li>
+                <li>Links de contato funcionando</li>
+                <li>Redes sociais configuradas</li>
+                <li>Formulários enviando dados</li>
+            </ul>
+
+            <h4>✅ SEO e Performance</h4>
+            <ul>
+                <li>Meta tags configuradas</li>
+                <li>Imagens otimizadas</li>
+                <li>Página carregando rápido</li>
+                <li>HTTPS ativo</li>
+                <li>Mobile-friendly</li>
+            </ul>
+
+            <h4>✅ Analytics</h4>
+            <ul>
+                <li>Google Analytics configurado</li>
+                <li>Facebook Pixel ativo</li>
+                <li>Conversões sendo rastreadas</li>
+                <li>Relatórios funcionando</li>
+            </ul>
+        </div>
+
+        <div class="step success">
+            <h3>6. URLs de Exemplo</h3>
+            <p>Após o deploy, sua landing page estará disponível em:</p>
+            
+            <div class="code">
+# Netlify
+https://seu-projeto.netlify.app
+
+# Vercel  
+https://seu-projeto.vercel.app
+
+# GitHub Pages
+https://seu-usuario.github.io/seu-repositorio
+
+# Domínio customizado
+https://seusite.com
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>7. Próximos Passos</h3>
+            <p>Para maximizar os resultados da sua landing page:</p>
+            
+            <ol>
+                <li><strong>Teste A/B:</strong> Experimente diferentes títulos e CTAs</li>
+                <li><strong>Otimize:</strong> Monitore métricas e faça ajustes</li>
+                <li><strong>Promova:</strong> Use redes sociais e marketing digital</li>
+                <li><strong>Analise:</strong> Acompanhe conversões e ROI</li>
+                <li><strong>Melhore:</strong> Colete feedback e itere</li>
+            </ol>
+        </div>
+
+        <div class="step warning">
+            <h3>⚠️ Problemas Comuns</h3>
+            <p>Se encontrar problemas:</p>
+            
+            <ul>
+                <li><strong>Quiz não funciona:</strong> Verifique se o config.js está sendo carregado</li>
+                <li><strong>Estilos quebrados:</strong> Confirme se todos os arquivos CSS estão no servidor</li>
+                <li><strong>Links não funcionam:</strong> Verifique se as URLs estão corretas</li>
+                <li><strong>Mobile não responsivo:</strong> Teste em diferentes dispositivos</li>
+                <li><strong>Analytics não rastreia:</strong> Confirme se os IDs estão corretos</li>
+            </ul>
+        </div>
+
+        <div class="step success">
+            <h3>🎉 Parabéns!</h3>
+            <p>Sua landing page com quiz está pronta para gerar leads e conversões!</p>
+            
+            <p><strong>Lembre-se:</strong> Uma landing page é um projeto vivo. Continue monitorando, testando e otimizando para melhores resultados.</p>
+        </div>
+    </div>
+</body>
+</html>

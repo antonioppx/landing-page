@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra a plataforma completa de experiência digital que revoluciona conversões. Quiz personalizado para encontrar sua solução ideal em 2 minutos!">
+    <meta name="keywords" content="experiência digital, transformação digital, personalização, conversão, marketing digital, plataforma, IA, machine learning">
+    <meta name="author" content="DX Solutions">
+    <meta property="og:title" content="Transforme Sua Experiência Digital - DX Solutions">
+    <meta property="og:description" content="Descubra a plataforma completa de experiência digital que revoluciona conversões.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dxsolutions.com">
+    <meta property="og:image" content="https://dxsolutions.com/og-image.jpg">
+    <title>Transforme Sua Experiência Digital - DX Solutions</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Performance optimizations -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    
+    <!-- Structured data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "DX Solutions",
+        "url": "https://dxsolutions.com",
+        "logo": "https://dxsolutions.com/logo.png",
+        "description": "Plataforma completa de experiência digital que revoluciona conversões",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+55-11-99999-9999",
+            "contactType": "customer service",
+            "email": "contato@dxsolutions.com"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h2>DX Solutions</h2>
+                </div>
+                <div class="nav-links">
+                    <a href="#inicio" class="nav-link">Início</a>
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#depoimentos" class="nav-link">Depoimentos</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                    <button class="cta-button nav-cta" onclick="scrollToSection('contato')">
+                        <i class="fas fa-rocket"></i>
+                        Começar Agora
+                    </button>
+                </div>
+                <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-particles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Plataforma #1 em Experiência Digital</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Transforme Sua</span>
+                    <span class="title-line highlight">Experiência Digital</span>
+                </h1>
+                <p class="hero-subtitle">Descubra a plataforma completa que revoluciona a forma como você conecta, personaliza e converte. Em apenas 2 minutos, nosso quiz inteligente identifica a solução perfeita para sua jornada de transformação digital.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span class="stat-number" data-target="98">0</span>
+                        <span class="stat-label">Taxa de Conversão</span>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-label">Minutos do Quiz</span>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="stat-number" data-target="50000">0</span>
+                        <span class="stat-label">Experiências Criadas</span>
+                    </div>
+                </div>
+                
+                <div class="hero-actions">
+                    <button class="cta-button primary" onclick="scrollToSection('contato')">
+                        <i class="fas fa-rocket"></i>
+                        <span>Começar Agora</span>
+                        <div class="button-shine"></div>
+                    </button>
+                    <button class="cta-button secondary" onclick="scrollToSection('sobre')">
+                        <i class="fas fa-play"></i>
+                        <span>Ver Demonstração</span>
+                    </button>
+                </div>
+                
+                <div class="hero-trust">
+                    <p>Confiam em nós:</p>
+                    <div class="trust-logos">
+                        <div class="trust-logo">TechCorp</div>
+                        <div class="trust-logo">E-commerce Pro</div>
+                        <div class="trust-logo">Fintech Solutions</div>
+                        <div class="trust-logo">+500 empresas</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="dashboard-title">Dashboard DX Solutions</div>
+                        <div class="dashboard-status">
+                            <div class="status-dot"></div>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="metric-value">+127%</div>
+                            <div class="metric-label">Conversões</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="metric-value">2.4k</div>
+                            <div class="metric-label">Usuários Ativos</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="metric-value">0.3s</div>
+                            <div class="metric-label">Tempo Resposta</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="floating-elements">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-chart-line"></i>
+                        <span>+300% Conversões</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-rocket"></i>
+                        <span>Implementação Rápida</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Enterprise-Grade</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Resultados Comprovados</h2>
+                <p>Empresas que implementaram nossa plataforma viram resultados extraordinários</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>+300% Conversões</h3>
+                    <p>Aumento médio na taxa de conversão em 90 dias</p>
+                    <div class="benefit-badge">Comprovado</div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>50% Menos Tempo</h3>
+                    <p>Redução no tempo de implementação de soluções</p>
+                    <div class="benefit-badge">Comprovado</div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>ROI 450%</h3>
+                    <p>Retorno sobre investimento no primeiro trimestre</p>
+                    <div class="benefit-badge">Comprovado</div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>+150% Engajamento</h3>
+                    <p>Aumento no engajamento e retenção de clientes</p>
+                    <div class="benefit-badge">Comprovado</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Por que escolher DX Solutions?</span>
+                    </div>
+                    <h2>Revolucione sua experiência digital com IA avançada</h2>
+                    <p>Nossa plataforma unifica dados, conteúdo e automação para criar experiências personalizadas em tempo real. Baseada em IA avançada e anos de experiência em transformação digital, oferecemos a solução completa que grandes empresas confiam.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>IA Preditiva</h3>
+                                <p>Machine learning que antecipa necessidades e comportamentos dos usuários em tempo real</p>
+                                <div class="feature-highlight">+85% precisão</div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Experiência em Tempo Real</h3>
+                                <p>Personalização instantânea baseada em comportamento e contexto do usuário</p>
+                                <div class="feature-highlight">Tempo real</div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Enterprise-Grade</h3>
+                                <p>Segurança, escalabilidade e conformidade para grandes organizações</p>
+                                <div class="feature-highlight">99.9% uptime</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <button class="cta-button primary" onclick="scrollToSection('contato')">
+                            <i class="fas fa-rocket"></i>
+                            <span>Começar Agora</span>
+                        </button>
+                        <div class="about-guarantee">
+                            <i class="fas fa-shield-check"></i>
+                            <span>Garantia de 30 dias ou seu dinheiro de volta</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="visual-container">
+                        <div class="dashboard-preview">
+                            <div class="dashboard-header">
+                                <div class="dashboard-title">Dashboard DX Solutions</div>
+                                <div class="dashboard-status">
+                                    <div class="status-dot"></div>
+                                    <span>Online</span>
+                                </div>
+                            </div>
+                            <div class="dashboard-content">
+                                <div class="metric-card">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="metric-value">+127%</div>
+                                    <div class="metric-label">Conversões</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="metric-value">2.4k</div>
+                                    <div class="metric-label">Usuários Ativos</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="metric-value">0.3s</div>
+                                    <div class="metric-label">Tempo Resposta</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-stats">
+                            <div class="stat-bubble bubble-1">
+                                <i class="fas fa-check-circle"></i>
+                                <span>LGPD Compliant</span>
+                            </div>
+                            <div class="stat-bubble bubble-2">
+                                <i class="fas fa-cloud"></i>
+                                <span>Cloud Native</span>
+                            </div>
+                            <div class="stat-bubble bubble-3">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Mobile First</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="depoimentos" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-quote-left"></i>
+                    <span>Depoimentos</span>
+                </div>
+                <h2>O que nossos clientes dizem</h2>
+                <p>Mais de 500 empresas já transformaram seus resultados com nossa plataforma</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonials-grid">
+                    <div class="testimonial-card featured">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"A plataforma revolucionou nossa experiência digital. Aumentamos 300% nas conversões e 150% na retenção de clientes. Simplesmente transformador!"</p>
+                            <div class="testimonial-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">+300%</span>
+                                    <span class="metric-label">Conversões</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">+150%</span>
+                                    <span class="metric-label">Retenção</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <div class="avatar-bg">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="author-info">
+                                <h4>Ana Silva</h4>
+                                <span>CTO - TechCorp Brasil</span>
+                                <div class="company-logo">TechCorp</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"A personalização em tempo real mudou completamente nossa estratégia. ROI de 450% no primeiro trimestre. Recomendo para qualquer empresa séria."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <div class="avatar-bg">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="author-info">
+                                <h4>Carlos Mendes</h4>
+                                <span>Diretor de Marketing Digital</span>
+                                <div class="company-logo">E-commerce Pro</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"Enterprise-grade com simplicidade de uso. Nossa equipe implementou em semanas o que antes levaria meses. Experiência excepcional!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <div class="avatar-bg">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="author-info">
+                                <h4>Mariana Costa</h4>
+                                <span>VP de Produto</span>
+                                <div class="company-logo">Fintech Solutions</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Empresas Atendidas</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfação</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4.9/5</div>
+                        <div class="stat-label">Avaliação Média</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-background">
+            <div class="cta-particles"></div>
+            <div class="cta-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">
+                    <i class="fas fa-fire"></i>
+                    <span>Oferta Limitada</span>
+                </div>
+                <h2>Pronto para revolucionar sua experiência digital?</h2>
+                <p>Junte-se a milhares de empresas que já transformaram seus resultados com nossa plataforma. Agora é sua vez!</p>
+                
+                <div class="cta-urgency">
+                    <div class="urgency-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Implementação em 2 semanas</span>
+                    </div>
+                    <div class="urgency-item">
+                        <i class="fas fa-gift"></i>
+                        <span>Consultoria gratuita incluída</span>
+                    </div>
+                    <div class="urgency-item">
+                        <i class="fas fa-shield-check"></i>
+                        <span>Garantia de 30 dias</span>
+                    </div>
+                </div>
+                
+                <div class="cta-actions">
+                    <button class="cta-button primary large" onclick="scrollToSection('contato')">
+                        <i class="fas fa-rocket"></i>
+                        <span>Começar Transformação - É Grátis!</span>
+                        <div class="button-shine"></div>
+                    </button>
+                    <div class="cta-guarantee">
+                        <i class="fas fa-lock"></i>
+                        <span>100% seguro e confidencial</span>
+                    </div>
+                </div>
+                
+                <div class="cta-social-proof">
+                    <div class="social-proof-item">
+                        <div class="proof-avatars">
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                            <div class="avatar-more">+500</div>
+                        </div>
+                        <span>empresas já começaram hoje</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section main">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>DX Solutions</h3>
+                    </div>
+                    <p>Transformando experiências digitais com IA e inovação. A plataforma completa para empresas que buscam resultados extraordinários.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Produtos</h4>
+                    <ul>
+                        <li><a href="#sobre">Plataforma DX</a></li>
+                        <li><a href="#quiz">Quiz Inteligente</a></li>
+                        <li><a href="#">Consultoria</a></li>
+                        <li><a href="#">Implementação</a></li>
+                        <li><a href="#">Suporte 24/7</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#depoimentos">Casos de Sucesso</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Imprensa</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span>(11) 99999-9999</span>
+                                <small>Seg-Sex 9h-18h</small>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>contato@dxsolutions.com</span>
+                                <small>Resposta em 2h</small>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>São Paulo, SP</span>
+                                <small>Brasil</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2024 DX Solutions. Todos os direitos reservados.</p>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="#">Política de Privacidade</a>
+                        <a href="#">Termos de Uso</a>
+                        <a href="#">LGPD</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Performance and Analytics -->
+    <script>
+        // Performance monitoring
+        window.addEventListener('load', function() {
+            // Track page load time
+            const loadTime = performance.now();
+            console.log('Page loaded in:', loadTime, 'ms');
+            
+            // Initialize animations
+            initializeAnimations();
+            
+            // Initialize counters
+            initializeCounters();
+        });
+        
+        // Mobile menu functionality
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            const menuToggle = document.querySelector('.mobile-menu-toggle');
+            
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        }
+        
+        // Smooth scroll to section
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+        
+        // Initialize animations
+        function initializeAnimations() {
+            // Intersection Observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe elements for animation
+            document.querySelectorAll('.benefit-card, .feature, .testimonial-card, .floating-card').forEach(el => {
+                observer.observe(el);
+            });
+        }
+        
+        // Initialize animated counters
+        function initializeCounters() {
+            const counters = document.querySelectorAll('.stat-number[data-target]');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const duration = 2000; // 2 seconds
+                const increment = target / (duration / 16);
+                let current = 0;
+                
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+                
+                // Start animation when element is visible
+                const counterObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            updateCounter();
+                            counterObserver.unobserve(entry.target);
+                        }
+                    });
+                });
+                
+                counterObserver.observe(counter);
+            });
+        }
+        
+        // Add floating particles effect
+        function createParticles() {
+            const particlesContainer = document.querySelector('.hero-particles');
+            if (!particlesContainer) return;
+            
+            for (let i = 0; i < 50; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 20 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Initialize particles
+        document.addEventListener('DOMContentLoaded', createParticles);
+        
+        // Add button shine effect
+        document.querySelectorAll('.cta-button.primary').forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                this.querySelector('.button-shine').style.animation = 'shine 0.6s ease-in-out';
+            });
+            
+            button.addEventListener('animationend', function() {
+                this.querySelector('.button-shine').style.animation = '';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra seu perfil ideal com nosso quiz personalizado. Receba resultados exclusivos e dicas personalizadas em apenas 2 minutos!">
+    <meta name="keywords" content="quiz, perfil, personalidade, desenvolvimento pessoal, autoconhecimento, teste, resultado personalizado">
+    <meta name="author" content="QuizPro">
+    <meta property="og:title" content="Quiz Personalizado - Descubra Seu Perfil Ideal">
+    <meta property="og:description" content="Descubra seu perfil ideal com nosso quiz personalizado. Receba resultados exclusivos e dicas personalizadas!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://quizpro.com">
+    <meta property="og:image" content="https://quizpro.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Quiz Personalizado - Descubra Seu Perfil Ideal">
+    <meta name="twitter:description" content="Descubra seu perfil ideal com nosso quiz personalizado. Receba resultados exclusivos e dicas personalizadas!">
+    <meta name="twitter:image" content="https://quizpro.com/og-image.jpg">
+    <link rel="canonical" href="https://quizpro.com">
+    <title>Quiz Personalizado - Descubra Seu Perfil Ideal | QuizPro
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+    
+    <!-- Facebook Pixel -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'FB_PIXEL_ID');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" 
+             src="https://www.facebook.com/tr?id=FB_PIXEL_ID&ev=PageView&noscript=1"/>
+    </noscript>
+    
+    <style>
+        /* Reset e configurações base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary-color: #22c55e;
+            --secondary-dark: #16a34a;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --text-white: #ffffff;
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --border-color: #e5e7eb;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--gradient-primary);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-white);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .dark-mode-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: var(--text-white);
+            padding: 10px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+        
+        .dark-mode-toggle:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.1);
+        }
+        
+        .header {
+            position: relative;
+        }
+
+        /* Main Content */
+        .main-content {
+            background: var(--bg-white);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow-xl);
+            margin-bottom: 40px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* CTA Button */
+        .cta-button {
+            background: var(--secondary-color);
+            color: var(--text-white);
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: var(--shadow-lg);
+            text-decoration: none;
+        }
+
+        .cta-button:hover {
+            background: var(--secondary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        /* Quiz Section */
+        .quiz-section {
+            display: none;
+            text-align: center;
+        }
+
+        .quiz-section.active {
+            display: block;
+        }
+
+        .quiz-header {
+            margin-bottom: 30px;
+        }
+
+        .quiz-title {
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .progress-container {
+            margin-bottom: 30px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--primary-color);
+            transition: width 0.3s ease;
+        }
+
+        .progress-text {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* Question */
+        .question {
+            margin-bottom: 30px;
+        }
+
+        .question-text {
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+        }
+
+        .options {
+            display: grid;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .option {
+            background: var(--bg-light);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .option:hover {
+            border-color: var(--primary-color);
+            background: #eff6ff;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .option.selected {
+            border-color: var(--primary-color);
+            background: #eff6ff;
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Navigation */
+        .quiz-navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 30px;
+        }
+
+        .nav-button {
+            background: var(--primary-color);
+            color: var(--text-white);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        .nav-button:disabled {
+            background: var(--text-light);
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Result Section */
+        .result-section {
+            display: none;
+            text-align: center;
+        }
+
+        .result-section.active {
+            display: block;
+        }
+
+        .result-icon {
+            font-size: 4rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .result-title {
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .result-description {
+            color: var(--text-light);
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .result-features {
+            background: var(--bg-light);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .result-features h3 {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .result-features ul {
+            list-style: none;
+        }
+
+        .result-features li {
+            padding: 8px 0;
+            color: var(--text-light);
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .result-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        /* Form Section */
+        .form-section {
+            display: none;
+            text-align: center;
+        }
+
+        .form-section.active {
+            display: block;
+        }
+
+        .form-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .form-subtitle {
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        .form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .form-input.error {
+            border-color: #ef4444;
+        }
+
+        .error-message {
+            color: #ef4444;
+            font-size: 0.9rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .error-message.show {
+            display: block;
+        }
+
+        .submit-button {
+            background: var(--secondary-color);
+            color: var(--text-white);
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .submit-button:hover {
+            background: var(--secondary-dark);
+            transform: translateY(-2px);
+        }
+
+        .submit-button:disabled {
+            background: var(--text-light);
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .success-message.active {
+            display: block;
+        }
+
+        .success-icon {
+            font-size: 4rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .success-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .success-text {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            color: var(--text-white);
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .main-content {
+                padding: 30px 20px;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .quiz-navigation {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-button {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 1.8rem;
+            }
+
+            .quiz-title {
+                font-size: 1.5rem;
+            }
+
+            .question-text {
+                font-size: 1.1rem;
+            }
+
+            .option {
+                padding: 15px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        /* Social Share */
+        .social-share {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+        
+        .social-share p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+        
+        .share-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .share-button {
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--text-white);
+        }
+        
+        .share-button.facebook {
+            background: #1877f2;
+        }
+        
+        .share-button.twitter {
+            background: #1da1f2;
+        }
+        
+        .share-button.linkedin {
+            background: #0077b5;
+        }
+        
+        .share-button.whatsapp {
+            background: #25d366;
+        }
+        
+        .share-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        /* Dark Mode */
+        .dark-mode {
+            --bg-white: #1f2937;
+            --text-dark: #f9fafb;
+            --text-light: #d1d5db;
+            --border-color: #374151;
+        }
+        
+        .dark-mode .main-content {
+            background: var(--bg-white);
+        }
+        
+        /* Smooth transitions */
+        .quiz-section,
+        .result-section,
+        .form-section,
+        .success-message {
+            transition: opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-star"></i> QuizPro
+            </div>
+            <p class="header-subtitle">Descubra seu perfil ideal em minutos</p>
+            <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Alternar modo escuro">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero" id="hero">
+                <h1 class="hero-title">Descubra Seu Perfil Ideal</h1>
+                <p class="hero-subtitle">
+                    Responda 3 perguntas simples e descubra qual é o seu perfil ideal. 
+                    Receba insights personalizados e dicas exclusivas para maximizar seu potencial!
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Perguntas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">2min</span>
+                        <span class="stat-label">Tempo</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Precisão</span>
+                    </div>
+                </div>
+
+                <button class="cta-button" onclick="startQuiz()">
+                    <i class="fas fa-play"></i>
+                    Descobrir Meu Perfil Agora
+                </button>
+            </section>
+
+            <!-- Quiz Section -->
+            <section class="quiz-section" id="quiz">
+                <div class="quiz-header">
+                    <h2 class="quiz-title">Quiz Personalizado</h2>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <p class="progress-text">Pergunta <span id="currentQuestion">1</span> de <span id="totalQuestions">3</span></p>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3 class="question-text" id="questionText"></h3>
+                    <div class="options" id="options"></div>
+                </div>
+
+                <div class="quiz-navigation">
+                    <button class="nav-button" id="prevButton" onclick="previousQuestion()" style="display: none;">
+                        <i class="fas fa-arrow-left"></i>
+                        Anterior
+                    </button>
+                    <button class="nav-button" id="nextButton" onclick="nextQuestion()" disabled>
+                        Próxima
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Result Section -->
+            <section class="result-section" id="result">
+                <div class="result-icon">
+                    <i id="resultIcon"></i>
+                </div>
+                <h2 class="result-title" id="resultTitle"></h2>
+                <p class="result-description" id="resultDescription"></p>
+                
+                <div class="result-features">
+                    <h3>Seu perfil inclui:</h3>
+                    <ul id="resultFeatures"></ul>
+                </div>
+
+                <button class="cta-button" onclick="showForm()">
+                    <i class="fas fa-envelope"></i>
+                    Receber Meu Resultado Completo
+                </button>
+                
+                <div class="social-share">
+                    <p>Compartilhe seu resultado:</p>
+                    <div class="share-buttons">
+                        <button class="share-button facebook" onclick="shareResult('facebook')">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button class="share-button twitter" onclick="shareResult('twitter')">
+                            <i class="fab fa-twitter"></i>
+                        </button>
+                        <button class="share-button linkedin" onclick="shareResult('linkedin')">
+                            <i class="fab fa-linkedin-in"></i>
+                        </button>
+                        <button class="share-button whatsapp" onclick="shareResult('whatsapp')">
+                            <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Form Section -->
+            <section class="form-section" id="form">
+                <h2 class="form-title">Receba Seu Resultado Completo</h2>
+                <p class="form-subtitle">
+                    Digite seus dados abaixo e receba um relatório detalhado com dicas personalizadas
+                </p>
+
+                <form class="form" id="leadForm" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                        <div class="error-message" id="nameError">Por favor, digite seu nome completo</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="email">E-mail</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                        <div class="error-message" id="emailError">Por favor, digite um e-mail válido</div>
+                    </div>
+
+                    <button type="submit" class="submit-button" id="submitButton">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar e Receber Resultado
+                    </button>
+                </form>
+            </section>
+
+            <!-- Success Message -->
+            <section class="success-message" id="success">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2 class="success-title">Perfeito! 🎉</h2>
+                <p class="success-text">
+                    Seu resultado foi enviado para seu e-mail. 
+                    Verifique sua caixa de entrada e também a pasta de spam.
+                </p>
+                <button class="cta-button" onclick="restartQuiz()">
+                    <i class="fas fa-redo"></i>
+                    Fazer Quiz Novamente
+                </button>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 QuizPro. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="config-quiz.js"></script>
+    <script>
+        // Configuração do Quiz
+        const quizConfig = {
+            questions: [
+                {
+                    id: 1,
+                    question: "Qual área você mais se identifica?",
+                    options: [
+                        { text: "Saúde e Bem-estar", value: "health" },
+                        { text: "Marketing e Negócios", value: "business" },
+                        { text: "Lifestyle e Desenvolvimento Pessoal", value: "lifestyle" },
+                        { text: "Tecnologia e Inovação", value: "tech" }
+                    ]
+                },
+                {
+                    id: 2,
+                    question: "Como você prefere aprender?",
+                    options: [
+                        { text: "Lendo livros e artigos", value: "reading" },
+                        { text: "Assistindo vídeos e cursos", value: "video" },
+                        { text: "Praticando e experimentando", value: "practice" },
+                        { text: "Interagindo com outras pessoas", value: "social" }
+                    ]
+                },
+                {
+                    id: 3,
+                    question: "Qual é seu principal objetivo atual?",
+                    options: [
+                        { text: "Melhorar minha saúde física", value: "physical" },
+                        { text: "Crescer profissionalmente", value: "career" },
+                        { text: "Desenvolver habilidades pessoais", value: "personal" },
+                        { text: "Aprender novas tecnologias", value: "learning" }
+                    ]
+                }
+            ],
+            results: {
+                "health_reading_physical": {
+                    title: "Perfil Wellness Scholar",
+                    description: "Você é uma pessoa que valoriza muito o conhecimento sobre saúde e bem-estar. Prefere aprender através da leitura e tem foco em melhorar sua saúde física.",
+                    icon: "fas fa-heart",
+                    features: [
+                        "Aprende melhor através da leitura",
+                        "Foco em saúde e bem-estar",
+                        "Valoriza conhecimento científico",
+                        "Disciplinado com rotinas de exercícios"
+                    ]
+                },
+                "business_video_career": {
+                    title: "Perfil Business Visionary",
+                    description: "Você é um profissional focado em crescimento de carreira. Prefere conteúdo visual e está sempre buscando oportunidades de desenvolvimento profissional.",
+                    icon: "fas fa-chart-line",
+                    features: [
+                        "Aprende melhor com vídeos",
+                        "Foco em crescimento profissional",
+                        "Visão estratégica de negócios",
+                        "Sempre buscando novas oportunidades"
+                    ]
+                },
+                "lifestyle_practice_personal": {
+                    title: "Perfil Lifestyle Explorer",
+                    description: "Você é uma pessoa que valoriza o desenvolvimento pessoal e prefere aprender fazendo. Está sempre experimentando novas formas de melhorar sua vida.",
+                    icon: "fas fa-compass",
+                    features: [
+                        "Aprende melhor praticando",
+                        "Foco em desenvolvimento pessoal",
+                        "Gosta de experimentar coisas novas",
+                        "Valoriza experiências práticas"
+                    ]
+                },
+                "tech_social_learning": {
+                    title: "Perfil Tech Innovator",
+                    description: "Você é uma pessoa apaixonada por tecnologia e inovação. Prefere aprender através da interação social e está sempre buscando novos conhecimentos.",
+                    icon: "fas fa-rocket",
+                    features: [
+                        "Aprende melhor interagindo",
+                        "Foco em tecnologia e inovação",
+                        "Gosta de compartilhar conhecimento",
+                        "Sempre atualizado com novidades"
+                    ]
+                }
+            }
+        };
+
+        // Estado global
+        let currentQuestion = 0;
+        let answers = [];
+        let currentResult = null;
+
+        // Elementos DOM
+        const hero = document.getElementById('hero');
+        const quiz = document.getElementById('quiz');
+        const result = document.getElementById('result');
+        const form = document.getElementById('form');
+        const success = document.getElementById('success');
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', function() {
+            // Configurar total de perguntas
+            document.getElementById('totalQuestions').textContent = quizConfig.questions.length;
+        });
+
+        // Função para iniciar o quiz
+        function startQuiz() {
+            currentQuestion = 0;
+            answers = [];
+            
+            // Esconder hero e mostrar quiz
+            hero.style.display = 'none';
+            quiz.classList.add('active');
+            
+            loadQuestion();
+        }
+
+        // Função para carregar pergunta
+        function loadQuestion() {
+            const question = quizConfig.questions[currentQuestion];
+            
+            // Atualizar progresso
+            document.getElementById('currentQuestion').textContent = currentQuestion + 1;
+            document.getElementById('progressFill').style.width = `${((currentQuestion + 1) / quizConfig.questions.length) * 100}%`;
+            
+            // Carregar pergunta
+            document.getElementById('questionText').textContent = question.question;
+            
+            // Carregar opções
+            const optionsContainer = document.getElementById('options');
+            optionsContainer.innerHTML = '';
+            
+            question.options.forEach((option, index) => {
+                const optionElement = document.createElement('div');
+                optionElement.className = 'option';
+                optionElement.textContent = option.text;
+                optionElement.onclick = () => selectOption(index);
+                optionsContainer.appendChild(optionElement);
+            });
+            
+            // Configurar navegação
+            const prevButton = document.getElementById('prevButton');
+            const nextButton = document.getElementById('nextButton');
+            
+            prevButton.style.display = currentQuestion > 0 ? 'flex' : 'none';
+            nextButton.disabled = true;
+            nextButton.textContent = currentQuestion === quizConfig.questions.length - 1 ? 'Ver Resultado' : 'Próxima';
+            
+            // Marcar opção selecionada se existir
+            if (answers[currentQuestion] !== undefined) {
+                const selectedOption = optionsContainer.children[answers[currentQuestion]];
+                selectedOption.classList.add('selected');
+                nextButton.disabled = false;
+            }
+        }
+
+        // Função para selecionar opção
+        function selectOption(index) {
+            // Remover seleção anterior
+            document.querySelectorAll('.option').forEach(option => {
+                option.classList.remove('selected');
+            });
+            
+            // Marcar nova seleção
+            event.target.classList.add('selected');
+            
+            // Salvar resposta
+            answers[currentQuestion] = index;
+            
+            // Habilitar botão próximo
+            document.getElementById('nextButton').disabled = false;
+        }
+
+        // Função para próxima pergunta
+        function nextQuestion() {
+            if (currentQuestion < quizConfig.questions.length - 1) {
+                currentQuestion++;
+                loadQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        // Função para pergunta anterior
+        function previousQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                loadQuestion();
+            }
+        }
+
+        // Função para mostrar resultado
+        function showResult() {
+            // Gerar chave do resultado
+            const resultKey = generateResultKey();
+            currentResult = quizConfig.results[resultKey] || getDefaultResult();
+            
+            // Atualizar elementos do resultado
+            document.getElementById('resultIcon').className = currentResult.icon;
+            document.getElementById('resultTitle').textContent = currentResult.title;
+            document.getElementById('resultDescription').textContent = currentResult.description;
+            
+            // Carregar features
+            const featuresList = document.getElementById('resultFeatures');
+            featuresList.innerHTML = '';
+            currentResult.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                featuresList.appendChild(li);
+            });
+            
+            // Mostrar resultado
+            quiz.classList.remove('active');
+            result.classList.add('active');
+        }
+
+        // Função para gerar chave do resultado
+        function generateResultKey() {
+            return answers.map(index => quizConfig.questions[answers.indexOf(index)].options[index].value).join('_');
+        }
+
+        // Função para resultado padrão
+        function getDefaultResult() {
+            return {
+                title: "Perfil Personalizado",
+                description: "Com base nas suas respostas, identificamos um perfil único e personalizado que combina diferentes características.",
+                icon: "fas fa-star",
+                features: [
+                    "Perfil único e personalizado",
+                    "Combinação de diferentes características",
+                    "Potencial para múltiplas áreas",
+                    "Adaptabilidade e versatilidade"
+                ]
+            };
+        }
+
+        // Função para mostrar formulário
+        function showForm() {
+            result.classList.remove('active');
+            form.classList.add('active');
+        }
+
+        // Função para enviar formulário
+        function submitForm(event) {
+            event.preventDefault();
+            
+            // Validar formulário
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            let isValid = true;
+            
+            // Validar nome
+            if (name.length < 2) {
+                showError('nameError', 'Por favor, digite seu nome completo');
+                isValid = false;
+            } else {
+                hideError('nameError');
+            }
+            
+            // Validar email
+            if (!isValidEmail(email)) {
+                showError('emailError', 'Por favor, digite um e-mail válido');
+                isValid = false;
+            } else {
+                hideError('emailError');
+            }
+            
+            if (isValid) {
+                // Simular envio
+                const submitButton = document.getElementById('submitButton');
+                submitButton.disabled = true;
+                submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+                
+                // Tracking de conversão
+                trackEvent('lead_conversion', {
+                    result: currentResult ? currentResult.title : 'Unknown',
+                    answers: answers
+                });
+                
+                // Enviar para CRM (webhook)
+                sendToCRM({
+                    name: name,
+                    email: email,
+                    result: currentResult ? currentResult.title : 'Unknown',
+                    answers: answers,
+                    timestamp: new Date().toISOString()
+                });
+                
+                setTimeout(() => {
+                    showSuccess();
+                }, 2000);
+            }
+        }
+
+        // Função para validar email
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        // Função para mostrar erro
+        function showError(elementId, message) {
+            const errorElement = document.getElementById(elementId);
+            errorElement.textContent = message;
+            errorElement.classList.add('show');
+            document.getElementById(elementId.replace('Error', '')).classList.add('error');
+        }
+
+        // Função para esconder erro
+        function hideError(elementId) {
+            const errorElement = document.getElementById(elementId);
+            errorElement.classList.remove('show');
+            document.getElementById(elementId.replace('Error', '')).classList.remove('error');
+        }
+
+        // Função para mostrar sucesso
+        function showSuccess() {
+            form.classList.remove('active');
+            success.classList.add('active');
+        }
+
+        // Função para reiniciar quiz
+        function restartQuiz() {
+            currentQuestion = 0;
+            answers = [];
+            currentResult = null;
+            
+            // Resetar formulário
+            document.getElementById('leadForm').reset();
+            hideError('nameError');
+            hideError('emailError');
+            document.getElementById('submitButton').disabled = false;
+            document.getElementById('submitButton').innerHTML = '<i class="fas fa-paper-plane"></i> Enviar e Receber Resultado';
+            
+            // Mostrar hero
+            success.classList.remove('active');
+            hero.style.display = 'block';
+        }
+
+        // Função para tracking de eventos
+        function trackEvent(eventName, data = {}) {
+            // Google Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', eventName, data);
+            }
+            
+            // Facebook Pixel
+            if (typeof fbq !== 'undefined') {
+                fbq('track', eventName, data);
+            }
+            
+            // Console log para debug
+            console.log('Event tracked:', eventName, data);
+        }
+        
+        // Função para enviar dados para CRM
+        function sendToCRM(data) {
+            const webhookUrl = 'https://seu-crm.com/webhook/quiz-lead';
+            
+            fetch(webhookUrl, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data)
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Lead enviado para CRM:', data);
+            })
+            .catch(error => {
+                console.error('Erro ao enviar para CRM:', error);
+            });
+        }
+        
+        // Função para compartilhamento social
+        function shareResult(platform) {
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent('Descobri meu perfil ideal! Faça o quiz você também.');
+            
+            let shareUrl;
+            switch (platform) {
+                case 'facebook':
+                    shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+                    break;
+                case 'twitter':
+                    shareUrl = `https://twitter.com/intent/tweet?url=${url}&text=${text}`;
+                    break;
+                case 'linkedin':
+                    shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${url}`;
+                    break;
+                case 'whatsapp':
+                    shareUrl = `https://wa.me/?text=${text}%20${url}`;
+                    break;
+            }
+            
+            if (shareUrl) {
+                window.open(shareUrl, '_blank', 'width=600,height=400');
+                trackEvent('social_share', { platform: platform });
+            }
+        }
+        
+        // Função para modo escuro
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('darkMode', document.body.classList.contains('dark-mode'));
+        }
+        
+        // Função para lazy loading
+        function lazyLoadImages() {
+            const images = document.querySelectorAll('img[data-src]');
+            
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.classList.remove('lazy');
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => imageObserver.observe(img));
+        }
+        
+        // Função para otimização de performance
+        function optimizePerformance() {
+            // Lazy loading
+            lazyLoadImages();
+            
+            // Debounce para scroll events
+            let scrollTimeout;
+            window.addEventListener('scroll', () => {
+                clearTimeout(scrollTimeout);
+                scrollTimeout = setTimeout(() => {
+                    // Executar ações de scroll aqui
+                }, 100);
+            });
+        }
+        
+        // Adicionar animações de entrada
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('.hero, .quiz-section, .result-section, .form-section, .success-message');
+            sections.forEach(section => {
+                section.classList.add('fade-in');
+            });
+            
+            // Inicializar otimizações
+            optimizePerformance();
+            
+            // Carregar preferência de modo escuro
+            const darkMode = localStorage.getItem('darkMode') === 'true';
+            if (darkMode) {
+                document.body.classList.add('dark-mode');
+            }
+            
+            // Tracking de página carregada
+            trackEvent('page_view');
+        });
+        
+        // Tracking de eventos do quiz
+        function startQuiz() {
+            currentQuestion = 0;
+            answers = [];
+            
+            // Esconder hero e mostrar quiz
+            hero.style.display = 'none';
+            quiz.classList.add('active');
+            
+            // Tracking
+            trackEvent('quiz_started');
+            
+            loadQuestion();
+        }
+        
+        function showResult() {
+            // Gerar chave do resultado
+            const resultKey = generateResultKey();
+            currentResult = quizConfig.results[resultKey] || getDefaultResult();
+            
+            // Atualizar elementos do resultado
+            document.getElementById('resultIcon').className = currentResult.icon;
+            document.getElementById('resultTitle').textContent = currentResult.title;
+            document.getElementById('resultDescription').textContent = currentResult.description;
+            
+            // Carregar features
+            const featuresList = document.getElementById('resultFeatures');
+            featuresList.innerHTML = '';
+            currentResult.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                featuresList.appendChild(li);
+            });
+            
+            // Mostrar resultado
+            quiz.classList.remove('active');
+            result.classList.add('active');
+            
+            // Tracking
+            trackEvent('quiz_completed', {
+                result: currentResult.title,
+                answers: answers
+            });
+        }
+    </script>
+</body>
+</html>
